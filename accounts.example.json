@@ -1,0 +1,14 @@
+[
+  {
+    "uid": "8590000000",
+    "password": "GUEST_PASSWORD",
+    "region": "IND",
+    "nickname": "example1"
+  },
+  {
+    "uid": "8590000001",
+    "password": "GUEST_PASSWORD",
+    "region": "IND",
+    "nickname": "example2"
+  }
+]

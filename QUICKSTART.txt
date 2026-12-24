@@ -1,0 +1,44 @@
+CRAFTLAND FIXED - QUICK START
+============================
+
+1) INSTALL (Termux / Linux)
+   pkg install python -y        # ya: apt install python3
+   pip install -r requirements.txt
+
+2) LOCAL WEB UI (localhost)
+   python3 ui_server.py --host 127.0.0.1 --port 8765
+   Browser: http://127.0.0.1:8765
+   Login:   admin / craftland123
+
+3) TERMUX / VPS (LAN / sab interfaces)
+   ./start.sh
+   # ya:
+   python3 ui_server.py --host 0.0.0.0 --port 8765 --no-browser
+
+4) TERMINAL DIRECT (web UI ke bina)
+   python3 app.py     # full menu: accounts JSON, map code, map time,
+                      # delay, bots
+   python3 main.py    # single account: UID + password + map code
+
+5) GUEST ACCOUNTS LOAD KAISE HOTE HAIN
+   File: accounts.json  (SIRF JSON - .txt support NAHI hai)
+   UI me: Accounts tab -> accounts.json upload
+   Terminal me: app.py poochta hai "Accounts JSON [accounts.json]"
+
+   Format A (list):
+   [
+     {"uid": "8599568810", "password": "GUEST_PASSWORD", "region": "IND"}
+   ]
+
+   Format B:
+   {"accounts": [{"uid": "8599568810", "password": "GUEST_PASSWORD"}]}
+
+   Required: uid + password
+   Optional: region, nickname, account_id, ingame_uid, ingame_name
+   Aliases: user/login_uid/game_uid, pass
+
+6) FILES
+   proxies.txt        optional proxy list (http://user:pass@ip:port)
+   banned_uids.json   optional banned-id filter
+   accounts.json      is zip me 20 tested accounts hain - apne accounts
+                      se replace kar sakte ho
